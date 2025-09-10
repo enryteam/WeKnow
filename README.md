@@ -3,7 +3,8 @@
 
 > 将重复性工作交给AI，让专业人士回归本质价值
 
-## 系统即将正式开源，敬请关注 **产品官网**：[https://zunchuang.tech/weknow/index.html](https://zunchuang.tech/weknow/index.html)
+## 系统即将正式开源，敬请关注 
+**产品官网**：[https://zunchuang.tech/weknow/index.html](https://zunchuang.tech/weknow/index.html)
 
 ### 🎯 核心理念
 
